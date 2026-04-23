@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Output files
+output.mp4
+*.mp4
+!concat_videos.py
+
+# Temp files
+temp/
+*.tmp
